@@ -16,7 +16,7 @@ The features are ordinary. Keeping them correct when things happen at the same t
 
 ## Origin
 
-Sky Take-Out (苍穹外卖) started as a team project in a Java backend course, on the course's starter code. My part was the menu, cart and order APIs, the Redis menu cache, the WebSocket order alerts and the unpaid-order timeout job. After the course I continued alone in this repository: I moved the customer app to React, added Docker and CI, and did the reliability and security work this README describes.
+Sky Take-Out started as a team project in a Java backend course, on the course's starter code. My part was the menu, cart and order APIs, the Redis menu cache, the WebSocket order alerts and the unpaid-order timeout job. After the course I continued alone in this repository: I moved the customer app to React, added Docker and CI, and did the reliability and security work this README describes.
 
 ## Architecture
 
